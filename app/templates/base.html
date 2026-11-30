@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
   <title>{% block title %}{{ app_name }}{% endblock %} · {{ app_name }}</title>
+  <meta name="description" content="{% block meta_description %}ZENTAVA OIMS: office information management for NGOs, schools, churches, businesses and public offices. Programmes and projects, MEAL, beneficiaries, budgets, procurement, assets and reports. By Kayron Global Tech Services.{% endblock %}">
   <script src="{{ url_for('static', filename='js/theme-init.js') }}"></script>
   <link rel="icon" href="{{ url_for('static', filename='img/favicon.svg') }}" type="image/svg+xml">
   <link rel="manifest" href="{{ url_for('pwa.manifest') }}">
